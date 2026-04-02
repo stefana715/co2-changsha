@@ -1,0 +1,34 @@
+# Large data files
+data/raw/**/*.nc
+data/raw/**/*.tif
+data/raw/**/*.tiff
+data/raw/**/*.shp
+data/raw/**/*.dbf
+data/raw/**/*.shx
+data/raw/**/*.prj
+data/raw/**/*.csv
+
+# Keep folder structure
+!data/raw/**/README*
+!data/**/README*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
